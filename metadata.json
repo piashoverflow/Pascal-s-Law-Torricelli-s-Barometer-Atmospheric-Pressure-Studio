@@ -1,0 +1,6 @@
+{
+  "name": "Pascal's Law, Torricelli's Barometer & Atmospheric Pressure Studio",
+  "description": "Interactive fluid mechanics and atmospheric pressure laboratory covering Pascal's Law hydraulic force multiplication, Torricelli's mercury barometer across altitudes, evacuated can crushing, and barometric weather forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
